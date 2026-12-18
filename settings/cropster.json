@@ -31,7 +31,7 @@
       "label": "Enable Integration",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send product and order changes to Cropster as they happen, and update order production states every 30 minutes",
+      "description": "Sends product and order changes as they happen, and updates production states every 30 minutes",
       "default": false
     },
     {
@@ -117,7 +117,7 @@
           "id": "wholesale_group",
           "label": "Wholesale customer group",
           "type": "short_text",
-          "description": "Optional. Orders from customers in this group ID are sent as wholesale"
+          "description": "Orders from customers in this group ID are sent as wholesale"
         }
       ]
     }

@@ -8,7 +8,7 @@
       "label": "Send to Cropster",
       "type": "boolean",
       "ui": "toggle",
-      "description": "Send this product to Cropster. Used when Products to send is set to marked products in the app settings."
+      "description": "Used when Products to send is set to marked products in the app settings"
     },
     {
       "id": "cropster_package_size",
@@ -52,7 +52,7 @@
           "label": "Send to Cropster",
           "function": "send-to-cropster",
           "loading_label": "Sending to Cropster…",
-          "hint": "Send up to 50 selected products to Cropster now"
+          "hint": "Up to 50 selected products at a time"
         }
       ]
     },

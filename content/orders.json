@@ -77,7 +77,7 @@
           "label": "Send to Cropster",
           "function": "send-to-cropster",
           "loading_label": "Sending to Cropster…",
-          "hint": "Send up to 50 selected orders to Cropster now"
+          "hint": "Up to 50 selected orders at a time"
         }
       ]
     },
